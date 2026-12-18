@@ -1,0 +1,71 @@
+{
+  "zones": [
+    "Centro",
+    "Pinheiros",
+    "Moema"
+  ],
+  "trips": [
+    {
+      "label": "Airport run",
+      "km": 42,
+      "minutes": 65,
+      "zone": "Guarulhos"
+    },
+    {
+      "label": "Groceries",
+      "km": 6,
+      "minutes": 38,
+      "zone": "Pinheiros"
+    },
+    {
+      "label": "Office",
+      "km": 11,
+      "minutes": 34,
+      "zone": "Centro"
+    },
+    {
+      "label": "Beach day",
+      "km": 88,
+      "minutes": 540,
+      "zone": "Santos"
+    },
+    {
+      "label": "Pharmacy",
+      "km": 3,
+      "minutes": 18,
+      "zone": "Moema"
+    },
+    {
+      "label": "Dinner",
+      "km": 8,
+      "minutes": 150,
+      "zone": "Pinheiros"
+    }
+  ],
+  "plans": [
+    {
+      "name": "Flex",
+      "monthly": 0,
+      "per_minute": 0.85,
+      "per_km": 1.1,
+      "included_minutes": 0,
+      "zone_fee": 25
+    },
+    {
+      "name": "Plus",
+      "monthly": 49,
+      "per_minute": 0.55,
+      "per_km": 0.85,
+      "included_minutes": 120,
+      "zone_fee": 15
+    },
+    {
+      "name": "Pro",
+      "monthly": 119,
+      "per_minute": 0.35,
+      "per_km": 0.6,
+      "included_minutes": 400,
+      "zone_fee": 0
+    }
+  ]
+}
